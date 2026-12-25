@@ -1,0 +1,130 @@
+{
+  "players": [
+    {
+      "id": "1",
+      "name": "Virat Kohli",
+      "sport": "Cricket"
+    },
+    {
+      "id": "2",
+      "name": "Babar Azam",
+      "sport": "Cricket"
+    },
+    {
+      "id": "3",
+      "name": "Joe Root",
+      "sport": "Cricket"
+    },
+    {
+      "id": "4",
+      "name": "Pat Cummins",
+      "sport": "Cricket"
+    },
+    {
+      "id": "5",
+      "name": "Jasprit Bumrah",
+      "sport": "Cricket"
+    },
+    {
+      "id": "6",
+      "name": "Kane Williamson",
+      "sport": "Cricket"
+    },
+    {
+      "id": "7",
+      "name": "Ben Stokes",
+      "sport": "Cricket"
+    },
+    {
+      "id": "8",
+      "name": "Shaheen Shah Afridi",
+      "sport": "Cricket"
+    },
+    {
+      "id": "9",
+      "name": "Rashid Khan",
+      "sport": "Cricket"
+    },
+    {
+      "id": "10",
+      "name": "MS Dhoni",
+      "sport": "Cricket"
+    },
+    {
+      "id": "11",
+      "name": "Lionel Messi",
+      "sport": "Football"
+    },
+    {
+      "id": "12",
+      "name": "Cristiano Ronaldo",
+      "sport": "Football"
+    },
+    {
+      "id": "13",
+      "name": "Kylian Mbappe",
+      "sport": "Football"
+    },
+    {
+      "id": "14",
+      "name": "Erling Haaland",
+      "sport": "Football"
+    },
+    {
+      "id": "15",
+      "name": "Mohamed Salah",
+      "sport": "Football"
+    },
+    {
+      "id": "16",
+      "name": "Virgil van Dijk",
+      "sport": "Football"
+    },
+    {
+      "id": "17",
+      "name": "Harry Kane",
+      "sport": "Football"
+    },
+    {
+      "id": "18",
+      "name": "Rohit Sharma",
+      "sport": "Cricket"
+    },
+    {
+      "id": "19",
+      "name": "Mohammad Rizwan",
+      "sport": "Cricket"
+    },
+    {
+      "id": "20",
+      "name": "Travis Head",
+      "sport": "Cricket"
+    },
+    {
+      "id": "21",
+      "name": "Shakib Al Hasan",
+      "sport": "Cricket"
+    },
+    {
+      "id": "22",
+      "name": "Neymar Jr",
+      "sport": "Football"
+    },
+    {
+      "id": "23",
+      "name": "Cristiano Ronaldo",
+      "sport": "Football"
+    },
+    {
+      "id": "24",
+      "name": "Lionel Messi",
+      "sport": "Football"
+    },
+    {
+      "id": "25",
+      "name": "Joe Root",
+      "sport": "Cricket"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
